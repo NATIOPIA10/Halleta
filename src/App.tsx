@@ -77,6 +77,34 @@ export default function App() {
       document.title = title;
       if (metaDesc && desc) metaDesc.setAttribute('content', desc.slice(0, 160));
     }
+
+    const iconHref = data.settings.logo_url || '/favicon.svg';
+    const iconType = data.settings.logo_url
+      ? data.settings.logo_url.endsWith('.svg')
+        ? 'image/svg+xml'
+        : data.settings.logo_url.endsWith('.png')
+          ? 'image/png'
+          : data.settings.logo_url.endsWith('.webp')
+            ? 'image/webp'
+            : 'image/jpeg'
+      : 'image/svg+xml';
+
+    let iconEl = document.querySelector<HTMLLinkElement>('link[rel="icon"]');
+    if (!iconEl) {
+      iconEl = document.createElement('link');
+      iconEl.rel = 'icon';
+      document.head.appendChild(iconEl);
+    }
+    iconEl.type = iconType;
+    iconEl.href = iconHref;
+
+    let appleEl = document.querySelector<HTMLLinkElement>('link[rel="apple-touch-icon"]');
+    if (!appleEl) {
+      appleEl = document.createElement('link');
+      appleEl.rel = 'apple-touch-icon';
+      document.head.appendChild(appleEl);
+    }
+    appleEl.href = iconHref;
   }, [data, route.path]);
 
   if (loadError) {
