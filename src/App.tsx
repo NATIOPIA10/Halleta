@@ -78,7 +78,7 @@ export default function App() {
       if (metaDesc && desc) metaDesc.setAttribute('content', desc.slice(0, 160));
     }
 
-    const iconHref = data.settings.logo_url || '/favicon.svg';
+    const iconHref = data.settings.logo_url || '/favicon.svg?v=2';
     const iconType = data.settings.logo_url
       ? data.settings.logo_url.endsWith('.svg')
         ? 'image/svg+xml'

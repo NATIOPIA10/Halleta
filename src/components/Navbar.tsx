@@ -1,6 +1,7 @@
 import {useState} from 'react';
-import {Armchair, Menu, Search, X} from 'lucide-react';
+import {Menu, Search, X} from 'lucide-react';
 import type {WebsiteSettings} from '../types';
+import HaLeTaMark from './HaLeTaMark';
 
 interface NavbarProps {
   settings: WebsiteSettings;
@@ -48,12 +49,7 @@ export default function Navbar({settings, currentPath, onNavigate}: NavbarProps)
               referrerPolicy="no-referrer"
             />
           ) : (
-            <span
-              aria-hidden="true"
-              className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl border border-[#A47750]/80 bg-[#FFFDF8] flex items-center justify-center text-[#A47750] shrink-0"
-            >
-              <Armchair className="w-4 h-4 sm:w-[18px] sm:h-[18px]" strokeWidth={1.7} />
-            </span>
+            <HaLeTaMark className="w-8 h-8 sm:w-10 sm:h-10" />
           )}
           <span className="truncate">{settings.site_name || 'ሀ.ሌ.ታ'}</span>
         </a>

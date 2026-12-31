@@ -1,6 +1,7 @@
-import {Armchair, ArrowUp, Clock, ExternalLink, MapPin} from 'lucide-react';
+import {ArrowUp, Clock, ExternalLink, MapPin} from 'lucide-react';
 import type {ContactMethod, WebsiteSettings} from '../types';
 import {buildChannelUrl, channelLabel} from '../lib/channels';
+import HaLeTaMark from './HaLeTaMark';
 
 interface FooterProps {
   settings: WebsiteSettings;
@@ -57,12 +58,7 @@ export default function Footer({
                   referrerPolicy="no-referrer"
                 />
               ) : (
-                <span
-                  aria-hidden="true"
-                  className="w-9 h-9 rounded-xl border border-[#C5A46D]/55 bg-[#3B2B20] flex items-center justify-center text-[#D4B481] shrink-0"
-                >
-                  <Armchair className="w-[18px] h-[18px]" strokeWidth={1.6} />
-                </span>
+                <HaLeTaMark className="w-10 h-10" />
               )}
               <span>{brandName}</span>
             </a>
