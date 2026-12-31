@@ -1,0 +1,6 @@
+{
+  "name": "Walnut & Resin Workshop",
+  "description": "Custom handcrafted wood and epoxy furniture portfolio, inquiry studio, and workshop management dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

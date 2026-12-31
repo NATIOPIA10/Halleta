@@ -1,0 +1,342 @@
+{
+  "counters": {
+    "admins": 1,
+    "categories": 6,
+    "products": 6,
+    "product_images": 10,
+    "inquiries": 3,
+    "product_reviews": 6,
+    "contact_methods": 7
+  },
+  "admins": [],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Dining Tables",
+      "slug": "dining-tables",
+      "created_at": "2026-10-30T05:47:40.068Z"
+    },
+    {
+      "id": 2,
+      "name": "Coffee Tables",
+      "slug": "coffee-tables",
+      "created_at": "2026-11-01T05:47:40.068Z"
+    },
+    {
+      "id": 3,
+      "name": "Console Tables",
+      "slug": "console-tables",
+      "created_at": "2026-11-04T05:47:40.068Z"
+    },
+    {
+      "id": 4,
+      "name": "Serving Boards",
+      "slug": "serving-boards",
+      "created_at": "2026-11-09T05:47:40.068Z"
+    },
+    {
+      "id": 5,
+      "name": "Wall Pieces",
+      "slug": "wall-pieces",
+      "created_at": "2026-11-14T05:47:40.068Z"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "category_id": 1,
+      "name": "Smoky Bronze River Dining Table",
+      "slug": "smoky-bronze-river-dining-table",
+      "short_description": "Bookmatched live-edge walnut slabs joined by a translucent smoky-bronze epoxy channel.",
+      "description": "Hand-selected from a single air-dried walnut tree, this centerpiece dining table preserves the sweeping natural edges of the timber while bridging the center with a crystal-clear smoky-bronze pour. Hand-sanded through 3000 grit and finished with plant-based hardwax oil for a warm, durable matte sheen that invites everyday gathering.",
+      "wood_type": "Black Walnut",
+      "epoxy_color": "Smoky Bronze",
+      "materials": "Kiln-dried walnut, UV-stabilized casting resin, powder-coated steel legs",
+      "dimensions": "240 × 100 × 76 cm",
+      "is_featured": true,
+      "is_published": true,
+      "created_at": "2026-11-19T05:47:40.068Z",
+      "updated_at": "2026-12-29T05:47:40.067Z"
+    },
+    {
+      "id": 2,
+      "category_id": 2,
+      "name": "Slate-Teal Estuary Coffee Table",
+      "slug": "slate-teal-estuary-coffee-table",
+      "short_description": "Compact live-edge walnut coffee table with a deep translucent slate-teal resin river.",
+      "description": "Inspired by quiet coastal inlets, subtle mineral pigments swirl gently inside a translucent slate-teal channel between warm walnut planks. Supported by slender matte-black steel hairpin legs, the piece anchors bright living spaces without visual heaviness.",
+      "wood_type": "Walnut",
+      "epoxy_color": "Translucent Slate Teal",
+      "materials": "Live-edge walnut, low-VOC epoxy resin, matte black steel",
+      "dimensions": "115 × 60 × 42 cm",
+      "is_featured": true,
+      "is_published": true,
+      "created_at": "2026-11-24T05:47:40.068Z",
+      "updated_at": "2026-12-09T05:47:40.068Z"
+    },
+    {
+      "id": 3,
+      "category_id": 3,
+      "name": "Amber Seam Hallway Console",
+      "slug": "amber-seam-hallway-console",
+      "short_description": "Slim architectural console uniting dark walnut grain with warm amber-gold resin inlays.",
+      "description": "Rather than hiding natural checks and knots, this console celebrates them with delicate veins of translucent amber resin that catch morning daylight along entryways and gallery walls. Crisp mortise-and-tenon joinery keeps the silhouette light and timeless.",
+      "wood_type": "Aged Dark Walnut",
+      "epoxy_color": "Warm Amber Gold",
+      "materials": "Solid walnut, clear amber-tinted resin, natural oil finish",
+      "dimensions": "140 × 34 × 80 cm",
+      "is_featured": true,
+      "is_published": true,
+      "created_at": "2026-12-01T05:47:40.068Z",
+      "updated_at": "2026-12-14T05:47:40.068Z"
+    },
+    {
+      "id": 4,
+      "category_id": 4,
+      "name": "Emerald Edge Serving Board",
+      "slug": "emerald-edge-serving-board",
+      "short_description": "Generous walnut charcuterie board bordered by swirling emerald and subtle gold resin.",
+      "description": "Cut from tightly figured walnut heartwood and finished with food-safe beeswax and mineral oil along the timber cutting zone. The resin ribbon forms an heirloom frame for cheeses, sourdough, and table gatherings.",
+      "wood_type": "Figured Walnut",
+      "epoxy_color": "Deep Emerald & Gold",
+      "materials": "Solid walnut, FDA-compliant surface resin, beeswax oil blend",
+      "dimensions": "52 × 26 × 2.5 cm",
+      "is_featured": false,
+      "is_published": true,
+      "created_at": "2026-12-07T05:47:40.068Z",
+      "updated_at": "2026-12-19T05:47:40.068Z"
+    },
+    {
+      "id": 5,
+      "category_id": 5,
+      "name": "Obsidian Burl Wall Clock",
+      "slug": "obsidian-burl-wall-clock",
+      "short_description": "One-of-a-kind round burl slice filled with matte obsidian and brushed gold resin.",
+      "description": "A sculptural timepiece crafted from richly knotted hardwood burl. Natural voids are cast in velvety matte black resin streaked with soft brushed gold pigment, paired with silent sweeping brass hands and inlaid hour pins.",
+      "wood_type": "Hardwood Burl",
+      "epoxy_color": "Matte Obsidian & Brushed Gold",
+      "materials": "Stabilized burl slab, matte epoxy resin, silent brass movement",
+      "dimensions": "48 cm diameter × 3.2 cm",
+      "is_featured": false,
+      "is_published": true,
+      "created_at": "2026-12-15T05:47:40.068Z",
+      "updated_at": "2026-12-24T05:47:40.068Z"
+    }
+  ],
+  "product_images": [
+    {
+      "id": 1,
+      "product_id": 1,
+      "file_path": "/src/assets/images/hero_walnut_river_table_1798435959810.jpg",
+      "is_main": true,
+      "sort_order": 0
+    },
+    {
+      "id": 2,
+      "product_id": 1,
+      "file_path": "/src/assets/images/workshop_artisan_craft_1798435962665.jpg",
+      "is_main": false,
+      "sort_order": 1
+    },
+    {
+      "id": 3,
+      "product_id": 2,
+      "file_path": "/src/assets/images/product_ocean_coffee_table_1798435960096.jpg",
+      "is_main": true,
+      "sort_order": 0
+    },
+    {
+      "id": 4,
+      "product_id": 2,
+      "file_path": "/src/assets/images/hero_walnut_river_table_1798435959810.jpg",
+      "is_main": false,
+      "sort_order": 1
+    },
+    {
+      "id": 5,
+      "product_id": 3,
+      "file_path": "/src/assets/images/product_amber_console_1798435962109.jpg",
+      "is_main": true,
+      "sort_order": 0
+    },
+    {
+      "id": 6,
+      "product_id": 3,
+      "file_path": "/src/assets/images/workshop_artisan_craft_1798435962665.jpg",
+      "is_main": false,
+      "sort_order": 1
+    },
+    {
+      "id": 7,
+      "product_id": 4,
+      "file_path": "/src/assets/images/product_charcuterie_board_1798435961400.jpg",
+      "is_main": true,
+      "sort_order": 0
+    },
+    {
+      "id": 8,
+      "product_id": 5,
+      "file_path": "/src/assets/images/product_wall_clock_1798435962000.jpg",
+      "is_main": true,
+      "sort_order": 0
+    }
+  ],
+  "inquiries": [
+    {
+      "id": 1,
+      "product_id": 1,
+      "inquiry_type": "custom_order",
+      "customer_name": "Hanna Bekele",
+      "phone": "+251911458210",
+      "email": "hanna.b@example.com",
+      "subject": "Custom 8-seater dining table",
+      "product_type": "Dining Table",
+      "wood_type": "Dark Walnut",
+      "epoxy_color": "Clear Smoky Bronze",
+      "dimensions": "260 × 105 × 76 cm",
+      "message": "We loved the Smoky Bronze River Dining Table and would like a slightly longer version for our sunlit dining room with matte black sled legs.",
+      "reference_image": "",
+      "preferred_channel": "whatsapp",
+      "status": "new",
+      "created_at": "2026-12-26T05:47:40.068Z"
+    },
+    {
+      "id": 2,
+      "product_id": 2,
+      "inquiry_type": "contact",
+      "customer_name": "Daniel Girma",
+      "phone": "+251922114409",
+      "email": "daniel.g@example.com",
+      "subject": "Care instructions & timber options",
+      "product_type": "",
+      "wood_type": "",
+      "epoxy_color": "",
+      "dimensions": "",
+      "message": "Hello, could we visit the workshop this Saturday to compare walnut and olive wood slabs in person?",
+      "reference_image": "",
+      "preferred_channel": "phone",
+      "status": "contacted",
+      "created_at": "2026-12-23T05:47:40.068Z"
+    }
+  ],
+  "product_reviews": [
+    {
+      "id": 1,
+      "product_id": 1,
+      "customer_name": "Martha T.",
+      "rating": 5,
+      "review_message": "The finish feels like silk and the smoky bronze pour catches the afternoon light beautifully. Everyone who visits asks where it was crafted.",
+      "is_hidden": false,
+      "ip_hash": "00a0caad8b908d1e246cedb57ad040122202fd5d045f64e3dd5681fc221d0afd",
+      "created_at": "2026-12-11T05:47:40.068Z"
+    },
+    {
+      "id": 2,
+      "product_id": 1,
+      "customer_name": "Samuel K.",
+      "rating": 5,
+      "review_message": "Thoughtful communication from slab selection to final waxing. Solid, heavy, heirloom quality workmanship.",
+      "is_hidden": false,
+      "ip_hash": "00a0caad8b908d1e246cedb57ad040122202fd5d045f64e3dd5681fc221d0afd",
+      "created_at": "2026-12-18T05:47:40.068Z"
+    },
+    {
+      "id": 3,
+      "product_id": 2,
+      "customer_name": "Rahel A.",
+      "rating": 5,
+      "review_message": "The slate-teal river tone is calm and sophisticated in person. Fits our linen sofa and oak floor perfectly.",
+      "is_hidden": false,
+      "ip_hash": "00a0caad8b908d1e246cedb57ad040122202fd5d045f64e3dd5681fc221d0afd",
+      "created_at": "2026-12-20T05:47:40.068Z"
+    },
+    {
+      "id": 4,
+      "product_id": 3,
+      "customer_name": "Yonas M.",
+      "rating": 4,
+      "review_message": "Minimal proportions and stunning grain continuity along the top edge. The amber resin vein looks subtle and warm.",
+      "is_hidden": false,
+      "ip_hash": "00a0caad8b908d1e246cedb57ad040122202fd5d045f64e3dd5681fc221d0afd",
+      "created_at": "2026-12-22T05:47:40.068Z"
+    },
+    {
+      "id": 5,
+      "product_id": 4,
+      "customer_name": "Liya D.",
+      "rating": 5,
+      "review_message": "Purchased as a housewarming gift and immediately wished we kept one for our own kitchen counter.",
+      "is_hidden": false,
+      "ip_hash": "00a0caad8b908d1e246cedb57ad040122202fd5d045f64e3dd5681fc221d0afd",
+      "created_at": "2026-12-24T05:47:40.068Z"
+    }
+  ],
+  "contact_methods": [
+    {
+      "id": 1,
+      "type": "whatsapp",
+      "value": "+251911234567",
+      "is_enabled": true,
+      "is_primary": true,
+      "sort_order": 1
+    },
+    {
+      "id": 2,
+      "type": "phone",
+      "value": "+251911234567",
+      "is_enabled": true,
+      "is_primary": false,
+      "sort_order": 2
+    },
+    {
+      "id": 3,
+      "type": "email",
+      "value": "studio@walnutandresin.com",
+      "is_enabled": true,
+      "is_primary": false,
+      "sort_order": 3
+    },
+    {
+      "id": 4,
+      "type": "telegram",
+      "value": "https://t.me/walnutandresin",
+      "is_enabled": true,
+      "is_primary": false,
+      "sort_order": 4
+    },
+    {
+      "id": 5,
+      "type": "instagram",
+      "value": "https://instagram.com/walnutandresin",
+      "is_enabled": true,
+      "is_primary": false,
+      "sort_order": 5
+    },
+    {
+      "id": 6,
+      "type": "facebook",
+      "value": "https://facebook.com/walnutandresin",
+      "is_enabled": false,
+      "is_primary": false,
+      "sort_order": 6
+    }
+  ],
+  "website_settings": {
+    "site_name": "ሀ.ሌ.ታ",
+    "logo_url": "",
+    "hero_image": "/src/assets/images/hero_walnut_river_table_1798435959810.jpg",
+    "hero_headline": "Where Natural Wood Meets Artistic Design.",
+    "hero_slogan": "Crafted by Nature. Finished with Art.",
+    "workshop_intro": "A one-person woodworking studio dedicated to turning character-rich timber slabs and subtle mineral-tinted epoxy resin into heirloom furniture built around your space.",
+    "about_story": "Founded with a quiet respect for fallen and sustainably sourced hardwood, ሀ.ሌ.ታ crafts one custom commission at a time. Every board is dried, flattened, joined, and poured by hand — never rushed through an assembly line.",
+    "owner_background": "Halleta Kibrom began working with reclaimed walnut and native hardwoods out of a single sunlit garage bench. Over years of refining hand-plane joinery and crystal-clear deep-pour resin techniques, the workshop grew into a bespoke portfolio serving homeowners, architects, and hospitality spaces.",
+    "philosophy": "We believe natural imperfections — sweeping live edges, mineral streaks, and organic voids — are the signature of authentic wood. Resin is never meant to overpower the grain, only to frame and preserve its story for generations.",
+    "craftsmanship": "Each commission moves patiently through moisture stabilization, bookmatched layout review, multi-stage deep pouring inside a dust-controlled chamber, progressive wet sanding to 3000 grit, and hand-rubbed natural hardwax oil.",
+    "about_image_main": "/src/assets/images/workshop_artisan_craft_1798435962665.jpg",
+    "about_image_secondary": "/src/assets/images/product_amber_console_1798435962109.jpg",
+    "footer_text": "Handcrafted one-of-a-kind wood and epoxy furniture built to custom order.",
+    "location_text": "Bole Sub-City, Addis Ababa — Studio Visits by Appointment",
+    "map_link": "https://maps.google.com/?q=Addis+Ababa",
+    "working_hours": "Mon – Sat · 9:00 AM – 6:00 PM"
+  }
+}
